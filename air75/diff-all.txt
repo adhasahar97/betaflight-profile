@@ -97,9 +97,10 @@ set osd_esc_rpm_pos = 150
 set osd_core_temp_pos = 278
 set osd_displayport_device = MAX7456
 set vtx_band = 5
-set vtx_channel = 3
-set vtx_power = 1
-set vtx_freq = 5732
+set vtx_channel = 8
+set vtx_power = 3
+set vtx_low_power_disarm = UNTIL_FIRST_ARM
+set vtx_freq = 5917
 set vcd_video_system = NTSC
 set craft_name = AIR75 F
 

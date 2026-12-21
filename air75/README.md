@@ -12,7 +12,7 @@ firmware (Betaflight 2026.6.0-alpha), upgraded the same day to 2026.6.2.
 | Barometer, GPS, compass | None |
 | Blackbox | 16 MB onboard flash (`blackbox_device = SPIFLASH`) |
 | Receiver | ExpressLRS **2.4 GHz**, CRSF on UART3. Radio model ID 3 on the TX15 internal module |
-| Video | Analog VTX, SmartAudio on UART2, OSD chip MAX7456 (30 x 13, NTSC). Factory channel R3 (5732 MHz), 25 mW |
+| Video | Analog VTX, SmartAudio on UART2, OSD chip MAX7456 (30 x 13, NTSC). Channel R8 (5917 MHz). 200 mW for outdoor flying, 25 mW until the first arm (factory: R3, 25 mW) |
 | ESCs | DShot300 bidirectional, 12-pole motors, `yaw_motors_reversed = ON` (props out) |
 | Battery | 1S LiHV (`vbat_max_cell_voltage = 440`, warning 3.45 V), current sensor on (`ibata_scale = 750`, `ibata_offset = -600`) |
 
