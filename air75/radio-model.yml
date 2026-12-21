@@ -389,10 +389,6 @@ customFn:
       swtch: "L2"
       func: HAPTIC
       def: "3,1,5"
-   10:
-      swtch: "ON"
-      func: LOGS
-      def: "2,1"
 flightModeData: 
    0:
       name: ""

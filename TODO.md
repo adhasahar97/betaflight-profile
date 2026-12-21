@@ -5,7 +5,7 @@
 - [x] Back up the factory config (Betaflight 2026.6.0-alpha, BetaFPV build).
 - [x] Standard switch layout, `feature TELEMETRY`, `report_cell_voltage = ON`.
 - [x] Radio model `AIR75` (`model5.yml`, ELRS model ID 3), cloned from METEOR75.
-- [ ] Select AIR75 on the radio, bind the receiver, set the 2.4 GHz packet rate (250 Hz) in the ExpressLRS Lua, check it links.
+- [x] Select AIR75 on the radio, bind the receiver, set the 2.4 GHz packet rate (250 Hz) in the ExpressLRS Lua, check it links (2026-12-21: 100%, -40 dBm at 100 mW).
 - [ ] Receiver tab (LiPo in, props off, do not arm): sticks and AUX1-AUX6 move the right channels.
 - [ ] RxBt on the radio shows the cell voltage with a pack in.
 - [ ] First hover in Angle mode.
