@@ -9,6 +9,8 @@ Betaflight configuration backups for my quads, one folder per craft.
 | [Meteor75 Pro](meteor75/) | BetaFPV G473 (`BETAFPVG473`) | Betaflight 2026.6.2 | [`meteor75/diff-all.txt`](meteor75/diff-all.txt) |
 | [Air75](air75/) | BetaFPV G473 V2 (`BETAFPVG473_V2`) | Betaflight 2026.6.2 | [`air75/diff-all.txt`](air75/diff-all.txt) |
 
+Everything I own, including craft not set up here yet and batteries: [INVENTORY.md](INVENTORY.md).
+
 Open work: [TODO.md](TODO.md).
 
 ## Standard switch layout
