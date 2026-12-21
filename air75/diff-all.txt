@@ -1,6 +1,6 @@
-
 # version
-# Betaflight / STM32G47X (G473) 2026.6.0-alpha Apr 15 2026 / 16:24:57 (norevision) MSP API: 1.48
+# Betaflight / STM32G474 (G474) 2026.6.2 Dec 21 2026 / 08:40:48 (e0b7bb01b) MSP API: 1.48
+# config rev: 3a406c5
 
 # start the command batch
 batch start
@@ -17,6 +17,7 @@ signature
 
 # feature
 feature TELEMETRY
+feature LED_STRIP
 feature OSD
 
 # beacon
@@ -121,6 +122,7 @@ set f_yaw = 40
 set d_max_roll = 30
 set d_max_pitch = 36
 set d_max_gain = 20
+set d_max_advance = 20
 set auto_profile_cell_count = 1
 set feedforward_jitter_factor = 5
 set simplified_master_multiplier = 85
@@ -175,4 +177,3 @@ battery_profile 0
 
 # save configuration
 save
-# 

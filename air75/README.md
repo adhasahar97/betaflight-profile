@@ -1,7 +1,7 @@
 # Air75
 
-BetaFPV Air75, 1S analog whoop (craft name `AIR75 F`). Onboarded 2026-12-21 on the factory
-firmware; not reflashed.
+BetaFPV Air75, 1S analog whoop (craft name `AIR75 F`). Onboarded 2026-12-21 on BetaFPV's factory
+firmware (Betaflight 2026.6.0-alpha), upgraded the same day to 2026.6.2.
 
 ## Hardware
 
@@ -18,14 +18,38 @@ firmware; not reflashed.
 
 ## Firmware
 
-Betaflight **2026.6.0-alpha** (Apr 15 2026, `norevision`): BetaFPV's factory build, kept as is.
-It is not a public release, so `diff-all.txt` only restores cleanly onto this same build. The
-untouched factory config is in
-[`archive/2026-12-21_bf-2026.6.0-alpha_factory-dump.txt`](archive/2026-12-21_bf-2026.6.0-alpha_factory-dump.txt)
-(a `dump`, plus the profile, rate and hardware sections).
+Betaflight **2026.6.2**, cloud build for `BETAFPVG473_V2`:
 
-No Chirp, Altitude Hold or GPS in this build. Moving to 2026.6.2 like the other quads means a
-cloud build for `BETAFPVG473_V2` and a config migration; not done.
+| Option | Value |
+|---|---|
+| Radio protocol | CRSF |
+| Telemetry protocol | Automatically included |
+| OSD protocol | Analog |
+| Motor protocol | DSHOT |
+| Other options | Acro Trainer, Altitude Hold, Chirp, LED Strip, VTX |
+
+Altitude Hold has no barometer to work with on this quad; it is only in the build to match the
+others. The CLI `bl` command reboots this board into DFU (`DFU in FS Mode`), no BOOT button needed.
+
+## Migration: factory 2026.6.0-alpha to 2026.6.2 (done 2026-12-21)
+
+The quad shipped with BetaFPV's own build, Betaflight 2026.6.0-alpha (Apr 15 2026, `norevision`).
+Its config is in `archive/`: the untouched factory
+[`dump`](archive/2026-12-21_bf-2026.6.0-alpha_factory-dump.txt) and the
+[`diff all`](archive/2026-12-21_bf-2026.6.0-alpha_diff-all.txt) taken after the switch layout and
+telemetry changes.
+
+That `diff all` restored onto 2026.6.2 with no errors; every setting name exists unchanged. A
+setting-by-setting comparison of the two full dumps (539 settings in common) found one tune value
+whose default differs between the builds:
+
+| Setting | Factory build default | 2026.6.2 default | Now |
+|---|---|---|---|
+| `d_max_advance` | 20 | 35 | 20, set explicitly to keep BetaFPV's tune as shipped |
+
+The other differences are defaults that do not matter here: the autopilot (`ap_*`) values, the
+positions of OSD elements that are switched off, and one new default-on OSD warning
+(`osd_warn_bitmask`). `feature LED_STRIP` is on because the build includes LED Strip.
 
 ## Modes
 
@@ -66,5 +90,6 @@ Restore: radio in USB Storage mode, copy `radio-model.yml` to `MODELS/model5.yml
 
 ## Tune
 
-BetaFPV's factory tune, PID profile `GF 1614`, sliders on (master 85). Rates: Actual-style
+BetaFPV's factory tune, PID profile `GF 1614`, sliders on (master 85), carried over to 2026.6.2
+unchanged. Rates: Actual-style
 factory values, super rate 75 / 75 / 70, expo 10 / 10 / 5. Unchanged.
