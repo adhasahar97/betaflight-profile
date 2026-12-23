@@ -1,5 +1,23 @@
 # TODO
 
+## TBS Mojito GT: onboarding (started 2026-12-23)
+
+- [x] Back up the config as received from the shop (INAV 9.1.0, TBS preset).
+- [x] Standard switch layout, ANGLE mode added, `report_cell_voltage = ON`.
+- [x] Radio model `MOJITO` (`model6.yml`, ELRS model ID 4), no mix on ch10, Li-ion battery alerts.
+- [ ] **GPS not detected**: fix the data wire (white to RX2, yellow to TX2), then check INAV shows the module and satellites.
+- [ ] Select MOJITO on the radio, set the packet rate and TX power in the ExpressLRS Lua, check it links.
+- [ ] Receiver tab: sticks move the right channels. Modes tab: SD, SB and SA light the modes in the README table.
+- [ ] Surface directions in MANUAL, prop off: stick back = all four up, stick left = left up and right down.
+- [ ] Crow brake: find which yaw-stick side gives outers up and inners down.
+- [ ] In ACRO, tilt the wing by hand: surfaces move against the tilt.
+- [ ] Motor direction, prop off: clockwise seen from behind.
+- [ ] Failsafe, prop off: radio off shows RTH in the OSD.
+- [ ] O4 Pro: activated, OSD shows in the goggles.
+- [ ] Centre of gravity on the marks with the flight battery, slightly nose-heavy.
+- [ ] Decide the Li-ion voltage limits in INAV (still LiPo: warning 3.5 V, minimum 3.3 V).
+- [ ] Maiden: flight 1 servo autotrim (SA middle until disarmed), flight 2 autotune, save.
+
 ## Air75: onboarding (started 2026-12-21)
 
 - [x] Back up the factory config (Betaflight 2026.6.0-alpha, BetaFPV build).

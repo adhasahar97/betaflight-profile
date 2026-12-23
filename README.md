@@ -1,6 +1,6 @@
 # betaflight-profile
 
-Betaflight configuration backups for my quads, one folder per craft.
+Flight controller configuration backups for my craft, one folder per craft. The quads run Betaflight; the Mojito GT wing runs INAV.
 
 | Craft | Board (Betaflight target) | Firmware | Config |
 |---|---|---|---|
@@ -8,6 +8,7 @@ Betaflight configuration backups for my quads, one folder per craft.
 | [ROC7](roc7/) | HAKRC F722 V2 (`HAKRCF722V2`) | Betaflight 2026.6.2 | [`roc7/diff-all.txt`](roc7/diff-all.txt) |
 | [Meteor75 Pro](meteor75/) | BetaFPV G473 (`BETAFPVG473`) | Betaflight 2026.6.2 | [`meteor75/diff-all.txt`](meteor75/diff-all.txt) |
 | [Air75](air75/) | BetaFPV G473 V2 (`BETAFPVG473_V2`) | Betaflight 2026.6.2 | [`air75/diff-all.txt`](air75/diff-all.txt) |
+| [TBS Mojito GT](mojito-gt/) (flying wing) | TBS Lucid H7 OEM (`TBS_LUCID_H7_OEM`) | INAV 9.1.0 | [`mojito-gt/diff-all.txt`](mojito-gt/diff-all.txt) |
 
 Everything I own, including craft not set up here yet and batteries: [INVENTORY.md](INVENTORY.md).
 
@@ -46,6 +47,7 @@ in each EdgeTX model. Selecting the model on the radio therefore selects the ban
 | ROC7 | 900 MHz | `model3.yml` ROC7 | 1 (`header.modelId.0.val`) |
 | Meteor75 Pro | 2.4 GHz | `model4.yml` METEOR75 | 2 |
 | Air75 | 2.4 GHz | `model5.yml` AIR75 | 3 |
+| TBS Mojito GT | 2.4 GHz | `model6.yml` MOJITO | 4 |
 
 A new craft gets the next free model ID. After creating its model, select it on the radio and set
 the packet rate for its band once in the ExpressLRS Lua script.
