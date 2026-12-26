@@ -5,7 +5,7 @@
 - [x] Back up the config as received from the shop (INAV 9.1.0, TBS preset).
 - [x] Standard switch layout, ANGLE mode added, `report_cell_voltage = ON`.
 - [x] Radio model `MOJITO` (`model6.yml`, ELRS model ID 4), no mix on ch10, Li-ion battery alerts.
-- [ ] **GPS not detected**: fix the data wire (white to RX2, yellow to TX2), then check INAV shows the module and satellites.
+- [x] GPS fault fixed 2026-12-26: harness moved from the UART6 pads to UART2 (white to RX2, yellow to TX2); INAV shows the module and 29 satellites.
 - [ ] Select MOJITO on the radio, set the packet rate and TX power in the ExpressLRS Lua, check it links.
 - [ ] Receiver tab: sticks move the right channels. Modes tab: SD, SB and SA light the modes in the README table.
 - [ ] Surface directions in MANUAL, prop off: stick back = all four up, stick left = left up and right down.

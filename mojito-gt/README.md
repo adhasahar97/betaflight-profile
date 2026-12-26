@@ -3,7 +3,7 @@
 TBS Mojito GT, a 130 cm FPV flying wing on 6S with one pusher motor. Assembled by the shop,
 received 2026-12-23. This craft runs **INAV**, not Betaflight.
 
-**Not flyable yet: the GPS is not detected (see [GPS fault](#gps-fault)).**
+GPS working since 2026-12-26 (see [GPS fault](#gps-fault-fixed)). Bench checks in [TODO.md](../TODO.md) are still open.
 
 ## Hardware
 
@@ -99,18 +99,24 @@ From the INAV 9.1.0 source, not the TBS manual:
   below 3.0 V, quiet with no pack.
 - Voice on switch: manual (SD up), acro (SD middle), cruise (SB middle), rth (SB down), armed (SE).
 
-## GPS fault
+## GPS fault (fixed)
 
-Found 2026-12-23, open.
+Found 2026-12-23, fixed 2026-12-26.
 
-- The module has power and its red LED blinks (it has a fix).
-- INAV reports `GPS=UNAVAILABLE`, `HW Version: Unknown`, on USB and on battery.
-- `gpspassthrough` on UART2 gave 0 bytes in 18 s.
-- Moving the GPS function to UART4, UART5, UART7 and UART8 in turn found nothing either.
+- **Symptom:** the module had power and a fix (red LED blinking), but INAV reported
+  `GPS=UNAVAILABLE`, `HW Version: Unknown`, on USB and on battery. `gpspassthrough` on UART2 gave
+  0 bytes, and so did UART4, UART5, UART7 and UART8.
+- **Cause:** the GPS harness (red 4V5, black GND, yellow, white) was soldered to the UART6 pads,
+  the same two data lines as the receiver plug. The receiver held the RX6 line, so the GPS data
+  never got through. A serial port serves one device; INAV does not allow GPS and serial RX on
+  one port either.
+- **Proof:** with the receiver unplugged and the GPS function moved to UART6, INAV detected a
+  u-blox M10 (protocol 34.09) with 23 satellites.
+- **Fix:** harness moved to the UART2 pads as in the manual (page 17: white to RX2, yellow to
+  TX2). No config change. Checked 2026-12-26 on USB: `GPS=OK`, 29 satellites, HDOP 0.93.
 
-So the GPS data wire does not reach the flight controller. Per the manual the white wire goes to
-the RX2 pad and yellow to TX2 on the underside of the PDB. Without GPS there is no RTH, no
-NAV CRUISE and no failsafe return.
+Trap met while testing: turning serial RX off on a port makes INAV reset `receiver_type` to
+`NONE`. Putting the port back is not enough; `set receiver_type = SERIAL` is needed too.
 
 ## Before the first flight
 
