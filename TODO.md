@@ -14,7 +14,8 @@
 - [ ] Motor direction, prop off: clockwise seen from behind.
 - [ ] Failsafe, prop off: radio off shows RTH in the OSD.
 - [ ] O4 Pro: activated, OSD shows in the goggles.
-- [ ] Video power switch: disarmed, SC down turns the O4 Pro off and SC up brings it back; armed (prop off), SC down does nothing.
+- [x] Video power switch works (2026-12-26): disarmed, SC down turns the O4 Pro off and SC up brings it back. The O4 Pro is on the switchable 10 V supply.
+- [ ] Video power switch, armed check (prop off): with SE down, SC down must leave the video on.
 - [ ] Centre of gravity on the marks with the flight battery, slightly nose-heavy.
 - [ ] Decide the Li-ion voltage limits in INAV (still LiPo: warning 3.5 V, minimum 3.3 V).
 - [ ] Maiden: flight 1 servo autotrim (SA middle until disarmed), flight 2 autotune, save.
