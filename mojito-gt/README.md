@@ -48,7 +48,7 @@ Same switches as the quads, with wing modes in the matching places.
 | SE | ch5, AUX1 | disarmed | | ARM |
 | SA | ch6, AUX2 | | SERVO AUTOTRIM | AUTO TUNE |
 | SB | ch7, AUX3 | | NAV CRUISE | NAV RTH |
-| SC | ch8, AUX4 | | | |
+| SC | ch8, AUX4 | | | Video power off (only while disarmed) |
 | SD | ch9, AUX5 | MANUAL | ACRO (no mode) | ANGLE |
 | SF | ch10, AUX6 | not sent by the radio model | | |
 
@@ -61,16 +61,19 @@ aux 4 21 1 1700 2100   # AUTO TUNE        AUX2 down
 aux 5 37 1 1300 1700   # SERVO AUTOTRIM   AUX2 middle
 aux 6 47 5 2050 2100   # USER1 (VSW rail)          AUX6, TBS preset
 aux 7 48 5 900 2100    # USER2 (camera, always on) AUX6, TBS preset
-aux 8 57 5 2050 2100   # USER3 (cuts VTX power)    AUX6, TBS preset
+aux 8 57 3 1700 2100   # USER3 (cuts VTX power)    AUX4 down, moved from AUX6
 aux 9 1 4 1700 2100    # ANGLE            AUX5 down
 ```
 
 In an INAV `aux` line the third number is the AUX channel counted from 0: 0 is AUX1 (ch5),
 4 is AUX5 (ch9).
 
-**ch10 high cuts the video transmitter power** (USER3, meant for bench cooling). On the quads SF
-feeds ch10, so the MOJITO radio model has no mix on ch10. Do not power the wing with another
-model selected and press SF.
+**SC down switches the video transmitter's power off** (USER3, for bench cooling), and only while
+disarmed. The radio model sends SC on ch8 only when SE is up, so arming always turns the video
+back on and SC cannot cut it in flight. The radio says "vtx off" when it takes effect. The air
+unit needs several seconds to start again, so switch SC up and wait for the picture before
+arming. In the TBS preset this was on ch10 at 2050 to 2100; the MOJITO radio model still has no
+mix on ch10, and USER1 and USER2 are left on it as shipped.
 
 The yaw stick is crow braking (`smix 8` to `11`, raw yaw stick input). One direction gives outer
 surfaces up and inner down; the other gives the reverse. Check on the bench which side is the
@@ -94,7 +97,7 @@ From the INAV 9.1.0 source, not the TBS manual:
 [`radio-model.yml`](radio-model.yml).
 
 - ELRS model ID 4. Set the packet rate and TX power once in the ExpressLRS Lua.
-- No mix on ch10 (see above).
+- No mix on ch10. SC feeds ch8 only while SE is up (see above); L5 = SC down and SE up plays "vtxoff".
 - Battery call-outs for Li-ion, per cell: voice below 3.3 V, haptic below 3.1 V, warning tone
   below 3.0 V, quiet with no pack.
 - Voice on switch: manual (SD up), acro (SD middle), cruise (SB middle), rth (SB down), armed (SE).

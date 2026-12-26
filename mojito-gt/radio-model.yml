@@ -159,7 +159,7 @@ mixData:
    weight: 100
    offset: 0
    delayUp: 0
-   swtch: "NONE"
+   swtch: "SE0"
    delayDown: 0
    speedUp: 0
    speedDown: 0
@@ -339,6 +339,14 @@ logicalSw:
       lsState: 0
       delay: 30
       duration: 0
+   4:
+      func: FUNC_AND
+      def: "SC2,SE0"
+      andsw: "NONE"
+      lsPersist: 0
+      lsState: 0
+      delay: 0
+      duration: 0
 customFn: 
    0:
       swtch: "ON"
@@ -384,6 +392,10 @@ customFn:
       swtch: "SD1"
       func: PLAY_TRACK
       def: "acro,1,1x"
+   12:
+      swtch: "L5"
+      func: PLAY_TRACK
+      def: "vtxoff,1,1x"
 flightModeData: 
    0:
       name: ""
