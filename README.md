@@ -8,6 +8,7 @@ Flight controller configuration backups for my craft, one folder per craft. The 
 | [ROC7](roc7/) | HAKRC F722 V2 (`HAKRCF722V2`) | Betaflight 2026.6.2 | [`roc7/diff-all.txt`](roc7/diff-all.txt) |
 | [Meteor75 Pro](meteor75/) | BetaFPV G473 (`BETAFPVG473`) | Betaflight 2026.6.2 | [`meteor75/diff-all.txt`](meteor75/diff-all.txt) |
 | [Air75](air75/) | BetaFPV G473 V2 (`BETAFPVG473_V2`) | Betaflight 2026.6.2 | [`air75/diff-all.txt`](air75/diff-all.txt) |
+| [Seeker 5](seeker5/) | TBS Lucid Pro FC (`TBS_LUCID_PRO_FC`) | Betaflight 2026.6.2 | [`seeker5/diff-all.txt`](seeker5/diff-all.txt) |
 | [TBS Mojito GT](mojito-gt/) (flying wing) | TBS Lucid H7 OEM (`TBS_LUCID_H7_OEM`) | INAV 9.1.0 | [`mojito-gt/diff-all.txt`](mojito-gt/diff-all.txt) |
 
 Everything I own, including craft not set up here yet and batteries: [INVENTORY.md](INVENTORY.md).
@@ -33,7 +34,7 @@ A quad without GPS (Meteor75 Pro, Air75) leaves out GPS RESCUE, ALT HOLD and POS
 SB then does nothing.
 
 Radio models on the TX15 (EdgeTX 2.12.5): `model1.yml` STELLAR, `model3.yml` ROC7 and
-`model4.yml` METEOR75 (both clones of STELLAR) and `model5.yml` AIR75 (clone of METEOR75). Each craft folder has a copy as `radio-model.yml`.
+`model4.yml` METEOR75 (both clones of STELLAR) and `model5.yml` AIR75 (clone of METEOR75) and `model7.yml` SEEKER5 (clone of STELLAR). Each craft folder has a copy as `radio-model.yml`.
 
 ## ELRS bands
 
@@ -48,6 +49,7 @@ in each EdgeTX model. Selecting the model on the radio therefore selects the ban
 | Meteor75 Pro | 2.4 GHz | `model4.yml` METEOR75 | 2 |
 | Air75 | 2.4 GHz | `model5.yml` AIR75 | 3 |
 | TBS Mojito GT | 2.4 GHz | `model6.yml` MOJITO | 4 |
+| Seeker 5 | 2.4 GHz (not confirmed yet) | `model7.yml` SEEKER5 | 5 |
 
 A new craft gets the next free model ID. After creating its model, select it on the radio and set
 the packet rate for its band once in the ExpressLRS Lua script.

@@ -1,5 +1,18 @@
 # TODO
 
+## Seeker 5: onboarding (started 2026-12-31)
+
+- [x] Back up the config as received (Betaflight 2025.12.2).
+- [x] Flash Betaflight 2026.6.2, restore the config, standard switch layout, `report_cell_voltage = ON`.
+- [x] Radio model `SEEKER5` (`model7.yml`, ELRS model ID 5), cloned from STELLAR.
+- [ ] Select SEEKER5 on the radio, bind the receiver, set the packet rate in the ExpressLRS Lua, check it links.
+- [ ] GPS detected with a battery in, gets a fix outdoors.
+- [ ] Setup tab orientation check (nose down, roll right, yaw right).
+- [ ] Receiver tab (LiPo in, props off, do not arm): sticks and AUX1-AUX6 move the right channels.
+- [ ] Motors tab, props off: motor order and direction (props out).
+- [ ] Erase the full blackbox flash, once the old logs are not needed.
+- [ ] First hover in Angle mode.
+
 ## TBS Mojito GT: onboarding (started 2026-12-23)
 
 - [x] Back up the config as received from the shop (INAV 9.1.0, TBS preset).

@@ -10,7 +10,7 @@ What I own, whether it has a config in this repo or not. Last updated 2026-12-23
 | [ROC7](roc7/) | 7 inch quad | | ELRS 900 MHz | Betaflight 2026.6.2 | Enrolled |
 | [Meteor75 Pro](meteor75/) | 75 mm whoop, 1S | DJI O4 Lite (moved from the Mobula8) | ELRS 2.4 GHz | Betaflight 2026.6.2 | Enrolled |
 | [Air75](air75/) | 75 mm whoop, 1S | Analog, 5.8 GHz | ELRS 2.4 GHz | Betaflight 2026.6.2 | Enrolled |
-| DeepSpace Seeker 5 | 5 inch quad | None (its O4 is on the STELLAR25) | | | Not enrolled |
+| [DeepSpace Seeker 5](seeker5/) | 5 inch quad | None (its O4 is on the STELLAR25) | CRSF, link not tested yet | Betaflight 2026.6.2 | Enrolled. Bind and GPS check still to do |
 | Mobula8 | 85 mm whoop | None (its O4 Lite is on the Meteor75 Pro) | | | Not enrolled |
 | Flywoo Firefly 18 V3 | 1.8 inch quad | None | | | Not enrolled |
 | [TBS Mojito GT](mojito-gt/) | 130 cm flying wing, 6S | DJI O4 Pro | BetaFPV SuperX Gemini Xross Mono (ELRS 2.4 GHz / 915 MHz), bound on 2.4 GHz | INAV 9.1.0 | Enrolled. GPS fixed 2026-12-26; bench checks and maiden still to do |
