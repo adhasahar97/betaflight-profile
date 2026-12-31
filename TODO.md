@@ -10,7 +10,7 @@
 - [ ] Setup tab orientation check (nose down, roll right, yaw right).
 - [ ] Receiver tab (LiPo in, props off, do not arm): sticks and AUX1-AUX6 move the right channels.
 - [ ] Motors tab, props off: motor order and direction (props out).
-- [ ] Erase the full blackbox flash, once the old logs are not needed.
+- [x] Erase the full blackbox flash (2026-12-31).
 - [ ] First hover in Angle mode.
 
 ## TBS Mojito GT: onboarding (started 2026-12-23)

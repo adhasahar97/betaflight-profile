@@ -14,7 +14,7 @@ Onboarded 2026-12-31 on Betaflight 2025.12.2, upgraded the same day to 2026.6.2.
 | Video | None fitted (its O4 is on the STELLAR25). UART3 is still set for MSP DisplayPort |
 | ESCs | DShot600 bidirectional, props out (`yaw_motors_reversed = ON`) |
 | Board alignment | `align_board_roll = 180`, `align_board_yaw = 0` (the board default is 180) |
-| Blackbox | 8 MB flash, **full** (2026-12-31) |
+| Blackbox | 8 MB flash, erased 2026-12-31 |
 
 ## Firmware
 
