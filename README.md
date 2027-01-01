@@ -9,6 +9,7 @@ Flight controller configuration backups for my craft, one folder per craft. The 
 | [Meteor75 Pro](meteor75/) | BetaFPV G473 (`BETAFPVG473`) | Betaflight 2026.6.2 | [`meteor75/diff-all.txt`](meteor75/diff-all.txt) |
 | [Air75](air75/) | BetaFPV G473 V2 (`BETAFPVG473_V2`) | Betaflight 2026.6.2 | [`air75/diff-all.txt`](air75/diff-all.txt) |
 | [Seeker 5](seeker5/) | TBS Lucid Pro FC (`TBS_LUCID_PRO_FC`) | Betaflight 2026.6.2 | [`seeker5/diff-all.txt`](seeker5/diff-all.txt) |
+| [Akmal](akmal/) (a friend's Stellar 25) | `DSH743AIO` | Betaflight 2025.12.5 | [`akmal/diff-all.txt`](akmal/diff-all.txt) |
 | [TBS Mojito GT](mojito-gt/) (flying wing) | TBS Lucid H7 OEM (`TBS_LUCID_H7_OEM`) | INAV 9.1.0 | [`mojito-gt/diff-all.txt`](mojito-gt/diff-all.txt) |
 
 Everything I own, including craft not set up here yet and batteries: [INVENTORY.md](INVENTORY.md).

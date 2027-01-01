@@ -1,0 +1,144 @@
+# version
+# Betaflight / STM32H743 (H743) 2025.12.5 Sep 11 2026 / 19:08:30 (norevision) MSP API: 1.47
+
+# start the command batch
+batch start
+
+# reset configuration to default settings
+defaults nosave
+
+board_name DSH743AIO
+manufacturer_id DS
+mcu_id 004c00433533511934363732
+signature 
+
+# name: Stellar 25
+
+# feature
+feature GPS
+feature TELEMETRY
+feature LED_STRIP
+feature OSD
+
+# serial
+serial UART1 131073 115200 57600 0 115200
+serial UART4 64 115200 57600 0 115200
+serial UART6 2 115200 57600 0 115200
+
+# beacon
+beacon RX_LOST
+beacon RX_SET
+
+# aux
+aux 0 0 0 1700 2100 0 0
+aux 1 1 4 1700 2100 0 0
+aux 2 46 2 1700 2100 0 0
+aux 3 13 3 1700 2100 0 0
+aux 4 35 5 1700 2100 0 0
+aux 5 2 4 1300 1700 0 0
+aux 6 3 2 1300 1700 0 0
+aux 7 11 2 1300 1700 0 0
+
+# master
+set gyro_lpf1_static_hz = 0
+set dyn_notch_q = 500
+set gyro_lpf1_dyn_min_hz = 0
+set acc_calibration = -14,5,-14,1
+set blackbox_sample_rate = 1/2
+set dshot_bidir = ON
+set motor_poles = 12
+set motor_output_reordering = 2,3,0,1,4,5,6,7
+set failsafe_procedure = GPS-RESCUE
+set align_board_roll = 180
+set vbat_max_cell_voltage = 440
+set crashflip_rate = 30
+set crashflip_auto_rearm = ON
+set small_angle = 180
+set gps_ublox_use_galileo = ON
+set gps_rescue_allow_arming_without_fix = ON
+set deadband = 2
+set yaw_deadband = 2
+set pos_hold_without_mag = ON
+set report_cell_voltage = ON
+set osd_vbat_pos = 301
+set osd_link_quality_pos = 2551
+set osd_tim_2_pos = 2464
+set osd_throttle_pos = 2368
+set osd_crosshairs_pos = 238
+set osd_ah_sbar_pos = 239
+set osd_ah_pos = 2234
+set osd_current_pos = 288
+set osd_mah_drawn_pos = 2528
+set osd_craft_name_pos = 2538
+set osd_gps_lon_pos = 2082
+set osd_gps_lat_pos = 2050
+set osd_gps_sats_pos = 2113
+set osd_home_dir_pos = 2158
+set osd_home_dist_pos = 2124
+set osd_warnings_pos = 14730
+set osd_avg_cell_voltage_pos = 2496
+set osd_battery_usage_pos = 49493
+set osd_flip_arrow_pos = 2426
+set osd_stat_bitmask = 276396
+set debug_mode = MULTI_GYRO_SCALED
+set craft_name = Stellar 25
+
+profile 0
+
+# profile 0
+set anti_gravity_gain = 70
+set yaw_lowpass_hz = 0
+set p_pitch = 72
+set i_pitch = 58
+set d_pitch = 71
+set f_pitch = 80
+set p_roll = 51
+set i_roll = 41
+set d_roll = 35
+set f_roll = 57
+set p_yaw = 51
+set i_yaw = 41
+set f_yaw = 57
+set angle_p_gain = 100
+set d_max_roll = 35
+set d_max_pitch = 71
+set feedforward_smooth_factor = 50
+set dyn_idle_min_rpm = 20
+set simplified_master_multiplier = 120
+set simplified_i_gain = 45
+set simplified_pi_gain = 95
+set simplified_d_max_gain = 0
+set simplified_feedforward_gain = 40
+set simplified_pitch_d_gain = 175
+set simplified_pitch_pi_gain = 135
+
+profile 1
+
+profile 2
+
+profile 3
+
+# restore original profile selection
+profile 0
+
+rateprofile 0
+
+# rateprofile 0
+set roll_expo = 28
+set pitch_expo = 28
+set yaw_expo = 28
+set roll_srate = 56
+set pitch_srate = 58
+set yaw_srate = 54
+
+rateprofile 1
+
+rateprofile 2
+
+rateprofile 3
+
+# restore original rateprofile selection
+rateprofile 0
+
+# save configuration
+save
