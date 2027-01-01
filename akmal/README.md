@@ -44,6 +44,12 @@ Akmal flies with his own radio, so there is no model for it on my TX15. It must 
   to AUX1 high (1700-2100)**, so the arm switch works the other way round from before.
 - Rates, OSD layout, cell voltage telemetry, lost-signal beeper, assisted crash flip.
 
+## Different on purpose
+
+`gps_rescue_allow_arming_without_fix = OFF` (the default; my STELLAR25 has it ON). It will not arm until GPS is
+ready. Reason: [betaflight#15960](https://github.com/betaflight/betaflight/issues/15960), GPS Rescue without a
+home point can disarm in the air.
+
 ## Kept as it was
 
 - PID tune. My STELLAR25's gains are much higher and were made for another board and loop rate.

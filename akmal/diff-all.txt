@@ -55,7 +55,6 @@ set crashflip_rate = 30
 set crashflip_auto_rearm = ON
 set small_angle = 180
 set gps_ublox_use_galileo = ON
-set gps_rescue_allow_arming_without_fix = ON
 set deadband = 2
 set yaw_deadband = 2
 set report_cell_voltage = ON
