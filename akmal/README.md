@@ -47,8 +47,11 @@ Akmal flies with his own radio, so there is no model for it on my TX15. It must 
 ## Different on purpose
 
 `gps_rescue_allow_arming_without_fix = OFF` (the default; my STELLAR25 has it ON). It will not arm until GPS is
-ready. Reason: [betaflight#15960](https://github.com/betaflight/betaflight/issues/15960), GPS Rescue without a
-home point can disarm in the air.
+ready, so there is always a home point. Without one GPS Rescue cannot fly home: the switch does not start it, and
+on a lost radio link the quad comes down where it is.
+
+Not affected by [betaflight#15960](https://github.com/betaflight/betaflight/issues/15960) (in-air disarm): that needs a build with the
+`FLIGHT_PLAN` option, which none of my builds use. Do not add it until that issue is fixed.
 
 ## Kept as it was
 
