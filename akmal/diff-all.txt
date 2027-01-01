@@ -1,5 +1,6 @@
 # version
-# Betaflight / STM32H743 (H743) 2025.12.5 Sep 11 2026 / 19:08:30 (norevision) MSP API: 1.47
+# Betaflight / STM32H743 (H743) 2026.6.2 Jan  1 2027 / 09:04:17 (e0b7bb01b) MSP API: 1.48
+# config rev: 3a406c5
 
 # start the command batch
 batch start
@@ -7,8 +8,8 @@ batch start
 # reset configuration to default settings
 defaults nosave
 
-board_name DSH743AIO
-manufacturer_id DS
+board_name DEEPSPACEH7AIO
+manufacturer_id DPDS
 mcu_id 004c00433533511934363732
 signature 
 
@@ -21,9 +22,8 @@ feature LED_STRIP
 feature OSD
 
 # serial
-serial UART1 131073 115200 57600 0 115200
-serial UART4 64 115200 57600 0 115200
 serial UART6 2 115200 57600 0 115200
+serial UART7 0 115200 57600 0 115200
 
 # beacon
 beacon RX_LOST
@@ -50,7 +50,7 @@ set motor_poles = 12
 set motor_output_reordering = 2,3,0,1,4,5,6,7
 set failsafe_procedure = GPS-RESCUE
 set align_board_roll = 180
-set vbat_max_cell_voltage = 440
+set ibata_scale = 250
 set crashflip_rate = 30
 set crashflip_auto_rearm = ON
 set small_angle = 180
@@ -58,7 +58,6 @@ set gps_ublox_use_galileo = ON
 set gps_rescue_allow_arming_without_fix = ON
 set deadband = 2
 set yaw_deadband = 2
-set pos_hold_without_mag = ON
 set report_cell_voltage = ON
 set osd_vbat_pos = 301
 set osd_link_quality_pos = 2551
@@ -102,6 +101,8 @@ set f_yaw = 57
 set angle_p_gain = 100
 set d_max_roll = 35
 set d_max_pitch = 71
+set d_max_gain = 37
+set d_max_advance = 20
 set feedforward_smooth_factor = 50
 set dyn_idle_min_rpm = 20
 set simplified_master_multiplier = 120
@@ -137,8 +138,20 @@ rateprofile 2
 
 rateprofile 3
 
+battery_profile 0
+
+# battery_profile 0
+set vbat_max_cell_voltage = 440
+
+battery_profile 1
+
+battery_profile 2
+
 # restore original rateprofile selection
 rateprofile 0
+
+# restore original battery_profile selection
+battery_profile 0
 
 # save configuration
 save
